@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="header_image.jpg" alt="Header Image" width="100%" />
-</div>
+
 
 <br />
 
